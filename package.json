@@ -1,0 +1,31 @@
+{
+  "name": "flaglint",
+  "version": "0.1.0",
+  "description": "Audit feature-flag definitions: missing owners, expired flags, stale permanent flags, forgotten on-by-defaults",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "flaglint": "bin/flaglint.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "feature-flags",
+    "release-engineering",
+    "linter",
+    "tech-debt",
+    "hygiene"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
